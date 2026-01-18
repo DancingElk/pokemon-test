@@ -1,0 +1,22 @@
+.spriteTable {
+    border:2px solid black;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+
+.statTable {
+    border:2px solid black;
+    margin-top:5px;
+    font-size: 11px;
+    width:340px;
+    border-radius: 5px;
+}
+
+.returnLink {
+    border:2px solid black;
+    border-radius: 5px;
+    margin-top:5px;
+    padding:3px;
+    font-size: 12px;
+}
